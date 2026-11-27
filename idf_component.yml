@@ -1,0 +1,4 @@
+version: "0.1.0"
+description: "Non-blocking ESP-IDF boot-backlog ring buffer and TCP log streamer (watch with nc <host> 3333)."
+dependencies:
+  idf: ">=5.0"

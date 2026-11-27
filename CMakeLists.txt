@@ -1,0 +1,10 @@
+idf_component_register(
+    SRCS
+        "src/LogSink.cpp"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_timer
+        freertos
+        lwip
+)
